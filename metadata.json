@@ -1,0 +1,7 @@
+{
+  "name": "Ruta Tricolor - Premium Travel Concierge",
+  "description": "A high-end travel companion app for regional travelers, featuring an AI concierge powered by Gemini with search grounding for real-time border info, community alerts, and curated route discovery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
